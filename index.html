@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Meridian & Vale, an independent business advisory website concept.">
+<title>Meridian & Vale — Clarity for your next move</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header">
+  <a class="brand" href="#main" aria-label="Meridian and Vale home"><span class="mark" aria-hidden="true">M<span>V</span></span><span>MERIDIAN <i>&amp;</i> VALE<small>BUSINESS ADVISORY</small></span></a>
+  <button id="menu" aria-expanded="false" aria-controls="nav">Menu <span aria-hidden="true">+</span></button>
+  <nav id="nav" aria-label="Main navigation"><a href="#services">Services</a><a href="#approach">Approach</a><a href="#estimate">Project planner</a><a class="button" href="#contact">Let's talk <span aria-hidden="true">↗</span></a></nav>
+</header>
+<main id="main" tabindex="-1">
+<section class="hero wrap">
+  <div class="hero-copy"><p class="eyebrow"><span class="dot"></span> Independent business advisory · Fictional concept</p>
+    <h1>Clarity for your <em>next big move.</em></h1>
+    <p class="lead">Bring structure to complexity. Build better strategies, smarter operations and digital experiences that move your business forward.</p>
+    <div class="actions"><a class="button" href="#services">Explore our services <span aria-hidden="true">↗</span></a><a class="text-link" href="#approach">How we work <span aria-hidden="true">→</span></a></div>
+  </div>
+  <div class="hero-art"><img src="atrium.webp" alt="Sunlight falling across a contemporary office atrium"><div class="image-caption"><span class="caption-mark" aria-hidden="true">↗</span><span>Built around your ambition.<small>Strategy · Operations · Digital</small></span></div></div>
+</section>
+<div class="focus"><div class="wrap focus-inner"><span>OUR FOCUS</span><span>Small businesses</span><span>Growing teams</span><span>New ventures</span></div></div>
+<section id="services" class="wrap section">
+  <div class="section-head"><div><p class="eyebrow">OUR SERVICES</p><h2>Make progress<br>with purpose.</h2></div><p>Three complementary disciplines. One clear objective: turn the right ideas into practical action.</p></div>
+  <div class="cards">
+    <article><div class="card-top"><span class="symbol" aria-hidden="true">↗</span><span class="card-index">Strategy</span></div><h3>Business strategy</h3><p>Define your positioning, priorities and a practical roadmap for growth.</p><button class="service" data-service="Strategy">Plan strategy <span aria-hidden="true">→</span></button></article>
+    <article><div class="card-top"><span class="symbol" aria-hidden="true">≋</span><span class="card-index">Operations</span></div><h3>Operational improvement</h3><p>Map workflows, reduce friction and build repeatable systems.</p><button class="service" data-service="Operations">Plan operations <span aria-hidden="true">→</span></button></article>
+    <article><div class="card-top"><span class="symbol" aria-hidden="true">⌘</span><span class="card-index">Digital</span></div><h3>Digital transformation</h3><p>Design a clear digital presence and choose tools that support your team.</p><button class="service" data-service="Digital">Plan digital <span aria-hidden="true">→</span></button></article>
+  </div>
+</section>
+<section id="approach" class="dark"><div class="wrap section">
+  <p class="eyebrow">HOW WE WORK</p><h2>From uncertainty<br>to a clear next step.</h2>
+  <div class="steps"><article><span>01</span><h3>Discover</h3><p>Understand your challenges and agree on meaningful goals.</p></article><article><span>02</span><h3>Design</h3><p>Prioritize opportunities and define a focused solution.</p></article><article><span>03</span><h3>Deliver</h3><p>Review the work and create a practical next-step plan.</p></article></div>
+</div></section>
+<section id="estimate" class="wrap section planner">
+ <div><p class="eyebrow">PROJECT PLANNER</p><h2>Start with<br>a ballpark.</h2><p class="muted">Explore sample project budgets as you choose a service and scope. These prices are illustrative, not an offer.</p></div>
+ <div class="planner-card">
+   <div class="split"><div><label for="service">Service</label><select id="service"><option>Strategy</option><option>Operations</option><option>Digital</option></select></div><div><label for="scope">Scope</label><select id="scope"><option value="1">Starter</option><option value="2">Growth</option><option value="3">Comprehensive</option></select></div></div>
+   <div class="quote"><span>Illustrative estimate</span><output id="price" aria-live="polite" for="service scope">₹15,000</output><p id="scopeInfo">A focused introductory engagement.</p></div>
+   <a class="button" href="#contact">Prepare a project brief <span aria-hidden="true">→</span></a>
+ </div>
+</section>
+<section id="faq" class="wrap section faq"><div><p class="eyebrow">COMMON QUESTIONS</p><h2>Good to know.</h2></div><div><details><summary>Is this a real consultancy?</summary><p>No. Meridian &amp; Vale is a fictional business created for an independent, AI-assisted freelance portfolio demonstration.</p></details><details><summary>How is the estimate calculated?</summary><p>A sample base price for each service is multiplied by the selected scope. It is not a real quote.</p></details><details><summary>Does the enquiry form send email?</summary><p>No. It creates a downloadable text brief locally in your browser.</p></details></div></section>
+<section id="contact" class="dark"><div class="wrap section contact">
+ <div><p class="eyebrow">LET'S PLAN</p><h2>Make your<br>next move.</h2><p>Try the demo project brief generator. Use fictional details; nothing is transmitted.</p></div>
+ <form id="brief"><div class="selected"><span>Your selected project</span><strong id="selectedSummary"></strong></div><div class="split"><div><label for="name">Name</label><input id="name" required maxlength="100" autocomplete="name" placeholder="Demo Person"></div><div><label for="email">Email</label><input id="email" type="email" required maxlength="150" autocomplete="email" placeholder="demo@example.com"></div></div><label for="message">Project goals</label><textarea id="message" required maxlength="2000" rows="4" placeholder="What would you like to improve?"></textarea><div class="actions"><button class="button" type="submit">Generate local brief <span aria-hidden="true">↓</span></button><a id="download" class="text-link" hidden download="project-brief.txt">Download brief ↓</a></div><p id="status" role="status"></p></form>
+</div></section>
+</main>
+<footer class="wrap footer"><span>Meridian &amp; Vale · Independent fictional portfolio concept</span><a href="#main">Back to top ↑</a></footer>
+</body>
+</html>

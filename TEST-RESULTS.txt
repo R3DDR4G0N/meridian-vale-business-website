@@ -1,0 +1,9 @@
+PASS initial INR estimate
+PASS all nine price combinations
+PASS navigation state and Escape
+PASS service selection
+PASS validation guard and local brief generation
+PASS stale brief invalidation
+PASS generated file content
+PASS JavaScript syntax check
+Browser testing locally blocked: Chromium executable is missing; see browser results if added.
